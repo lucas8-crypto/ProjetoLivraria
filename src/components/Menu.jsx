@@ -11,6 +11,7 @@ function Menu(){
             <Link to={'/Empresa'}>Empresa</Link>
             <Link to={'/Produtos'}>Produtos</Link>
             <Link to={'/Contato'}>Contatos</Link>
+            <Link to={'/Dogs'}>Dogs</Link>
         </nav>
 
         

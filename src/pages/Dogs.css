@@ -1,0 +1,19 @@
+#dogs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 78vh;
+    gap: 20px;
+    padding: 20px;
+}
+
+#dogs img{
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+#dogs button{
+    cursor: pointer;
+    border-radius: 20px;
+}
