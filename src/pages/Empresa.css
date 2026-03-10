@@ -1,0 +1,26 @@
+#empresa {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 1rem;
+}
+
+#empresa h1 {
+    font-size: 3em;
+    color: #000;
+}
+
+#empresa h2 {
+    font-size: 2em;
+    padding: 1rem;
+    color: #000;
+}
+
+#empresa p {
+    padding: 1rem;
+    font-size: 2rem;
+    color: #000;
+}

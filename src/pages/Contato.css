@@ -1,0 +1,17 @@
+#contatos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    height: 82vh;
+    padding: 1rem;
+}
+
+#contatos h1 {
+    font-size: 3em;
+    color: #000;
+}
+
+#contatos p {
+    font-size: 1.5rem;
+    color: #000;
+}

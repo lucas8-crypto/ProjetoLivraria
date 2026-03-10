@@ -1,0 +1,34 @@
+#produtos {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 1rem;
+}
+
+#produtos h1 {
+    font-size: 3em;
+    color: #000;
+}
+
+#produtos h2{
+    font-size: 1em;
+    color: #000;
+}
+
+#produtos ul {
+    gap: 20px;
+    padding: 0;
+}
+
+#produtos li{
+    font-size: 1.5rem;
+    color: #000;
+}
+
+#produtos p {
+    font-size: 1em;
+    color: #000;
+}

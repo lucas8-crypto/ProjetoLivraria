@@ -1,0 +1,17 @@
+#menu {
+    margin: 0;
+    padding: 0;
+    background-color: #fff5da;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
